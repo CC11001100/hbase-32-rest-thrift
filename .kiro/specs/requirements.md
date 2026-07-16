@@ -1,8 +1,8 @@
-# 需求：{{TOPIC_TITLE}}
+# 需求：REST 与 Thrift 网关
 
 ## 目标
 
-本仓库用动画演示 HBase 知识点「{{TOPIC_TITLE}}」的执行过程，帮助用户直观理解。
+本仓库用动画演示 HBase 知识点「REST 与 Thrift 网关」的执行过程，帮助用户直观理解。
 
 ## 用户故事
 

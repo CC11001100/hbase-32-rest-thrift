@@ -1,4 +1,4 @@
-# 设计：{{TOPIC_TITLE}}
+# 设计：REST 与 Thrift 网关
 
 ## 架构
 
